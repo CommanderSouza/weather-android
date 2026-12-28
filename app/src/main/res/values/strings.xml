@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="now">Now</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="here">Where I am</string>
+    <string name="places">Places</string>
+    <string name="more">More</string>
+    <string name="back">Back</string>
+    <string name="clear">Clear</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove">Remove</string>
+    <string name="refresh">Refresh</string>
+    <string name="settings">Settings</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="again">Try again</string>
+    <string name="asking">Getting the forecast…</string>
+    <string name="not_yet">No forecast yet</string>
+    <string name="updated">Updated %1$s</string>
+    <string name="percent">%1$d%%</string>
+    <string name="from_to">%1$s to %2$s</string>
+    <string name="from">From %1$s</string>
+    <string name="until">Until %1$s</string>
+    <string name="hours_minutes">%1$d h %2$d min</string>
+    <string name="centimetres">%1$s cm</string>
+    <string name="up_to">Up to %1$s</string>
+
+    <!-- Now -->
+    <string name="feels">Feels like %1$s</string>
+    <string name="highest">Highest</string>
+    <string name="lowest">Lowest</string>
+    <string name="like_yesterday">About as warm as yesterday</string>
+    <string name="warmer">%1$s warmer than yesterday</string>
+    <string name="colder">%1$s colder than yesterday</string>
+    <string name="chance_of_rain">%1$s chance of rain</string>
+    <string name="at_night">At night: %1$s</string>
+    <string name="today_in">Today in %1$s</string>
+    <string name="tomorrow_in">Tomorrow in %1$s</string>
+
+    <!-- Cards -->
+    <string name="next_hours">Next hours</string>
+    <string name="next_days">Next days</string>
+    <string name="rain_soon">Rain soon</string>
+    <string name="rain_from">Rain from %1$s</string>
+    <string name="rain_from_until">Rain from %1$s to %2$s</string>
+    <string name="rain_until">Rain until %1$s</string>
+    <string name="rain_lasts">Rain for the next two hours</string>
+    <string name="temperature">Temperature</string>
+    <string name="feels_like">Feels like</string>
+    <string name="rain">Rain</string>
+    <string name="snow">Snow</string>
+    <string name="chance">Chance of rain</string>
+    <string name="wind">Wind</string>
+    <string name="wind_from">From the %1$s</string>
+    <string name="gusts">Gusts</string>
+    <string name="gusts_of">Gusts %1$s</string>
+    <string name="air">Air quality</string>
+    <string name="mostly">Mostly %1$s</string>
+    <string name="uv">UV index</string>
+    <string name="up_to_today">Up to %1$s today</string>
+    <string name="humidity">Humidity</string>
+    <string name="dew_point">Dew point</string>
+    <string name="pressure">Pressure</string>
+    <string name="rising">Rising</string>
+    <string name="falling">Falling</string>
+    <string name="steady">Steady</string>
+    <string name="clouds">Clouds</string>
+    <string name="visibility">Visibility</string>
+    <string name="sees_fog">Very poor</string>
+    <string name="sees_poor">Poor</string>
+    <string name="sees_fair">Fair</string>
+    <string name="sees_good">Good</string>
+    <string name="sun">Sun</string>
+    <string name="sunshine">Sunshine</string>
+    <string name="daylight">%1$s of daylight</string>
+    <string name="sun_stays_up">Does not set</string>
+    <string name="sun_stays_down">Does not rise</string>
+    <string name="moon">Moon</string>
+    <string name="moon_stays_up">Does not set</string>
+    <string name="moon_stays_down">Does not rise</string>
+    <string name="rises">Rises</string>
+    <string name="sets">Sets</string>
+    <string name="credit_forecast">Forecast: %1$s (CC BY 4.0)</string>
+    <string name="credit_air">Air: CAMS, through Open-Meteo (CC BY 4.0)</string>
+    <string name="credit_warnings">Warnings: FOSS Public Alert Server</string>
+
+    <!-- Warnings -->
+    <string name="warning">Official warning</string>
+    <string name="warnings">Official warnings</string>
+    <string name="no_warnings_known">Official warnings could not be read.</string>
+    <string name="what_comes">What to expect</string>
+    <string name="what_to_do">What to do</string>
+    <string name="told_by">From %1$s</string>
+    <string name="open_page">Open its page</string>
+    <string name="severity_unknown">Severity unknown</string>
+    <string name="severity_minor">Minor</string>
+    <string name="severity_moderate">Moderate</string>
+    <string name="severity_severe">Severe</string>
+    <string name="severity_extreme">Extreme</string>
+
+    <!-- Troubles -->
+    <string name="trouble_permission">The app is not allowed to know where the phone is. Tap to allow it.</string>
+    <string name="trouble_location_off">Location is off on this phone. Tap to turn it on.</string>
+    <string name="trouble_not_found">The phone does not know where it is right now. Tap to try again.</string>
+    <string name="trouble_offline">There is no connection to the site.</string>
+    <string name="trouble_busy">The site is busy. Try again in a while.</string>
+    <string name="trouble_refused">The site refused to answer.</string>
+    <string name="trouble_unreadable">The site gave an answer that the app cannot read.</string>
+    <string name="old_forecast">This forecast is from %1$s.</string>
+    <string name="no_position">There is no forecast until the phone is found.</string>
+
+    <!-- Places -->
+    <string name="search_places">Search for a place</string>
+    <string name="type_a_place">Type a town, or coordinates such as -25.43, -49.27.</string>
+    <string name="no_place">No place has this name.</string>
+    <string name="is_there">Already there</string>
+    <string name="follow">Follow this phone</string>
+    <string name="follow_detail">The forecast for wherever you are</string>
+    <string name="first_place">Escale and the notifications go by the first place.</string>
+    <string name="source_as_set">As in the settings (%1$s)</string>
+    <string name="welcome">Which weather?</string>
+    <string name="welcome_text">The app can follow this phone, or show the places that you choose.</string>
+    <string name="welcome_privacy">The place goes to the sites that make the forecast, to about a kilometre. There are no accounts and no trackers.</string>
+
+    <!-- Settings -->
+    <string name="forecast">Forecast</string>
+    <string name="source">Source</string>
+    <string name="look_every">Look for a new forecast</string>
+    <string name="only_open">Only while the app is open</string>
+    <string name="every_hour">Every hour</string>
+    <string name="every_hours">Every %d hours</string>
+    <string name="follow_always">Follow the phone in the background</string>
+    <string name="follow_always_detail">Else Escale and the notifications keep to the place where the app was last open. Choose “Allow all the time”.</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_off">Notifications are off</string>
+    <string name="notifications_off_detail">The app cannot tell you anything. Tap to change that.</string>
+    <string name="tell_warnings_detail">New ones, except minor ones</string>
+    <string name="tell_rain_detail">When a look in the background finds rain in the next two hours</string>
+    <string name="tell_rain_not">Only Open-Meteo tells the rain by the quarter of an hour</string>
+    <string name="days_news">Today and tomorrow</string>
+    <string name="never">Never</string>
+    <string name="about_at">At about %1$s</string>
+    <string name="appearance">Appearance</string>
+    <string name="cards">Cards</string>
+    <string name="cards_detail">What the main screen shows, and in which order</string>
+    <string name="rain_card_detail">Shows only when rain is near</string>
+    <string name="units">Units</string>
+    <string name="about">Weather %1$s. Free software under the GPL, not connected with any weather service.</string>
+
+    <!-- Sites -->
+    <string name="sites">What each site learns</string>
+    <string name="sites_detail">Who is asked, and for what</string>
+    <string name="sites_text">Every site sees the address of your internet connection, and the coordinates to two decimals, about a kilometre. None gets a name, an account or a number of the phone.</string>
+    <string name="sites_always">Always</string>
+    <string name="sites_choice">If you like</string>
+    <string name="site_forecast">%1$s: the coordinates of your places</string>
+    <string name="site_search">Search for places</string>
+    <string name="site_search_detail">Open-Meteo: the words that you type, and the language</string>
+    <string name="site_escale">The launcher gets the forecast of your first place from this app, and asks no site itself</string>
+    <string name="site_air">Open-Meteo: the coordinates of your places</string>
+    <string name="site_warnings">alerts.kde.org, which gathers those of the weather services: a small square around your places</string>
+    <string name="site_names">The name of where you are</string>
+    <string name="site_names_detail">Android’s own service first. Where it knows none, openstreetmap.org: the coordinates and the language</string>
+
+    <!-- Sky -->
+    <string name="sky_clear">Clear</string>
+    <string name="sky_mostly_clear">Mostly clear</string>
+    <string name="sky_partly_cloudy">Partly cloudy</string>
+    <string name="sky_cloudy">Cloudy</string>
+    <string name="sky_haze">Haze</string>
+    <string name="sky_squalls">Strong wind</string>
+    <string name="sky_fog">Fog</string>
+    <string name="sky_rime_fog">Freezing fog</string>
+    <string name="sky_light_drizzle">Light drizzle</string>
+    <string name="sky_drizzle">Drizzle</string>
+    <string name="sky_heavy_drizzle">Heavy drizzle</string>
+    <string name="sky_freezing_drizzle">Freezing drizzle</string>
+    <string name="sky_light_rain">Light rain</string>
+    <string name="sky_rain">Rain</string>
+    <string name="sky_heavy_rain">Heavy rain</string>
+    <string name="sky_freezing_rain">Freezing rain</string>
+    <string name="sky_light_sleet">Light sleet</string>
+    <string name="sky_sleet">Sleet</string>
+    <string name="sky_light_snow">Light snow</string>
+    <string name="sky_snow">Snow</string>
+    <string name="sky_heavy_snow">Heavy snow</string>
+    <string name="sky_snow_grains">Snow grains</string>
+    <string name="sky_light_showers">Light showers</string>
+    <string name="sky_showers">Showers</string>
+    <string name="sky_heavy_showers">Heavy showers</string>
+    <string name="sky_sleet_showers">Sleet showers</string>
+    <string name="sky_snow_showers">Snow showers</string>
+    <string name="sky_heavy_snow_showers">Heavy snow showers</string>
+    <string name="sky_hail">Hail</string>
+    <string name="sky_thunderstorm">Thunderstorm</string>
+    <string name="sky_thunderstorm_hail">Thunderstorm with hail</string>
+
+    <string-array name="directions">
+        <item>north</item>
+        <item>northeast</item>
+        <item>east</item>
+        <item>southeast</item>
+        <item>south</item>
+        <item>southwest</item>
+        <item>west</item>
+        <item>northwest</item>
+    </string-array>
+
+    <string-array name="air_levels">
+        <item>Excellent</item>
+        <item>Fair</item>
+        <item>Poor</item>
+        <item>Unhealthy</item>
+        <item>Very unhealthy</item>
+        <item>Dangerous</item>
+    </string-array>
+
+    <string-array name="uv_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+        <item>Very high</item>
+        <item>Extreme</item>
+    </string-array>
+
+    <string-array name="moon_phases">
+        <item>New moon</item>
+        <item>Waxing crescent</item>
+        <item>First quarter</item>
+        <item>Waxing gibbous</item>
+        <item>Full moon</item>
+        <item>Waning gibbous</item>
+        <item>Last quarter</item>
+        <item>Waning crescent</item>
+    </string-array>
+</resources>
