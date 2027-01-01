@@ -52,11 +52,20 @@ The 95 tests and pictures pass, and lint finds no errors (its hints: newer libra
 release builds, without a key and at 2.9 MB, but was never started. `app/proguard-rules.pro` exists for one missing annotation of
 suncalc. On Escale's side the modules with changes compile and their tests pass; the whole launcher was not put together.
 
+## Test build 1, 2026-12-31
+
+He asked for APKs to try: `weather-test-1.apk`, the debug build `local.weather.android.debug` with Android's debug mode off, as that makes an app slow, signed with a key made for the test (`adb run-as` needs a normal debug build,
+and one signed with another key goes on only after this one is removed). It follows **the Escale he has
+at home**, 0.27.0: `EscaleTheme.kt` is the copy of Camera and Files, in which a debug app asks the Escale that is the home screen. A release asks as before; take it into Escale's reference copy, or drop it here.
+That Escale knows nothing of this app yet, so its widgets and search wait for `duet/companions`. Besides, a row without an action no longer swallows taps (`Line` in `Look.kt`), which Files had on a phone. All tests of the app passed again.
+
+Started for the first time, on an emulator (Android 16, x86-64, very slow). It starts on its first page. The sites were still closed to the session on 2026-12-31, so **no forecast has ever been read from a real site**; that stays the first thing to try.
+
 ## Never tried
 
 - **The real sites.** The session's network was closed to all of them. Every answer in the tests was written by hand from
   the sites' documentation, so a field may be named or shaped otherwise. This is the first thing to try.
-- **A phone or an emulator.** The screens were only drawn by Roborazzi.
+- **A phone.** On an emulator only what stands above.
 - The position, with microG and without; Android's geocoder; the permission for the background.
 - The notifications, the alarms and the background work, also after a restart.
 - Escale and the app talking to each other. Each side was only tested against made-up answers.
