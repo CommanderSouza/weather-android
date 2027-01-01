@@ -118,7 +118,8 @@ fun Line(
     title: String, detail: String? = null, @DrawableRes icon: Int? = null, enabled: Boolean = true, wrong: Boolean = false, start: (@Composable () -> Unit)? = null,
     onClick: (() -> Unit)? = null, end: @Composable RowScope.() -> Unit = {},
 ) = Row(
-    Modifier.fillMaxWidth().clickable(enabled && onClick != null) { onClick?.invoke() }.heightIn(min = 56.dp).padding(start = 16.dp, end = 12.dp, top = 8.dp, bottom = 8.dp),
+    // Without an action it must not take touches either, or a row around it never gets them
+    Modifier.fillMaxWidth().then(if (onClick != null) Modifier.clickable(enabled) { onClick() } else Modifier).heightIn(min = 56.dp).padding(start = 16.dp, end = 12.dp, top = 8.dp, bottom = 8.dp),
     verticalAlignment = Alignment.CenterVertically,
 ) {
     if (icon != null) Sym(icon, tint = MaterialTheme.colorScheme.primary)
@@ -183,7 +184,7 @@ fun Empty(@DrawableRes icon: Int, text: String, modifier: Modifier = Modifier, a
 fun Banner(text: String, @DrawableRes icon: Int, modifier: Modifier = Modifier, bad: Boolean = false, onClick: (() -> Unit)? = null) {
     val colors = MaterialTheme.colorScheme
     Surface(modifier.fillMaxWidth(), MaterialTheme.shapes.medium, if (bad) colors.errorContainer else colors.secondaryContainer) {
-        Row(Modifier.clickable(onClick != null) { onClick?.invoke() }.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.then(if (onClick != null) Modifier.clickable { onClick() } else Modifier).padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
             Sym(icon)
             Text(text, Modifier.padding(start = 12.dp), style = MaterialTheme.typography.bodyMedium)
         }
