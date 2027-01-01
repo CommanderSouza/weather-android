@@ -6,6 +6,7 @@ package local.escale.theme
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.os.Bundle
 import android.util.Log
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -72,8 +73,7 @@ object EscaleTheme {
     }
 
     private fun ask(context: Context) {
-        val debug = context.packageName.endsWith(".debug")
-        val escale = if (debug) "local.escale.android.debug" else "local.escale.android"
+        val escale = escale(context)
         val provider = context.packageManager.resolveContentProvider("$escale.theme", 0)
         if (provider?.packageName != escale) {
             keep(context, null)
@@ -86,6 +86,15 @@ object EscaleTheme {
         } catch (e: Exception) {
             Log.w("EscaleTheme", "Escale did not answer, keeping the last theme", e)
         }
+    }
+
+    /** The Escale to follow. A debug app has the choice of two: the one that is the home screen, or else the one that is there. */
+    private fun escale(context: Context): String {
+        val release = "local.escale.android"
+        if (!context.packageName.endsWith(".debug")) return release
+        val packages = context.packageManager
+        val home = packages.resolveActivity(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME), PackageManager.MATCH_DEFAULT_ONLY)?.activityInfo?.packageName
+        return listOf(release, "$release.debug").sortedByDescending { it == home }.firstOrNull { packages.resolveContentProvider("$it.theme", 0) != null } ?: release
     }
 
     private fun keep(context: Context, new: Theme?) {
